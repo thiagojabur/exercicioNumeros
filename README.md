@@ -1,5 +1,7 @@
 Exercício JAVA 1 
+
 Na própria classe Principal instancie quatro variáveis e associe quatro valores inteiros.
+
 1 - Descubra o maior e mostre na tela.
 2 - Descubra o menor e mostre na tela.
 3 - Faça a soma e mostre na tela.
